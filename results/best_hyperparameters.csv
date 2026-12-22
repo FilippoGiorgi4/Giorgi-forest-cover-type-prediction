@@ -1,0 +1,4 @@
+Model,max_depth,max_features,min_samples_leaf,min_samples_split,n_estimators,l2_regularization,learning_rate,max_bins,max_iter,max_leaf_nodes
+Random Forest,20.0,0.5,2,4.0,254.0,,,,,
+Extra Trees,30.0,1.0,1,4.0,334.0,,,,,
+Hist Gradient Boosting,,,16,,,0.3745401188473625,0.19162143208968577,127.0,171.0,35.0
